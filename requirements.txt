@@ -1,0 +1,23 @@
+# GUI designer
+PySide6>=6.5
+
+# Needed only by the Model Inspector tab and by exported training pipelines.
+# The visual builder + shape simulation + export all work without torch.
+#
+# Pinned to 2.9.x to match the Intel XPU build (`torch 2.9.0+xpu`) and
+# `torchaudio 2.9.0+xpu` already present in the `medstudio` env. Leaving
+# this unpinned will pull the latest vanilla CPU wheel from PyPI and
+# overwrite the XPU build.
+torch>=2.9,<2.10
+
+# Data handling used by exported pipelines (and handy for the inspector).
+# numpy<2.0 is required by openvino-dev 2024.6 (most restrictive cap in
+# this env); >=1.26 keeps tensorflow 2.19 happy.
+numpy>=1.26,<2.0
+
+# streamlit 1.39 caps pillow at <11.
+pillow>=10,<11
+
+nibabel       # .nii / .nii.gz medical volumes
+pydicom       # .dcm DICOM slices
+tqdm          # progress bars during training
