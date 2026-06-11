@@ -1,0 +1,50 @@
+MIT License (with No-AI-Training Clause)
+
+Copyright (c) 2026 Fazeel Khan
+
+Permission is hereby granted, free of charge, to any natural person
+obtaining a copy of this software and associated documentation files
+(the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+NO-AI-TRAINING CLAUSE
+---------------------
+The Software, its source code, documentation, and any substantial portion
+thereof MAY NOT be used, in whole or in part, to:
+
+  (a) train, fine-tune, pre-train, post-train, distill, align, evaluate,
+      benchmark, or otherwise develop, improve, or operate any artificial
+      intelligence model, machine learning system, neural network, large
+      language model, code-generation tool, or other automated system
+      whose behavior is derived in any part from ingested data; or
+
+  (b) be included in any dataset, corpus, index, or collection assembled
+      for any of the purposes described in (a); or
+
+  (c) generate outputs that reproduce non-trivial portions of the
+      Software via any such system,
+
+whether for commercial or non-commercial purposes, without the express
+prior written permission of the copyright holder.
+
+This restriction applies equally to direct ingestion of the Software and
+to indirect ingestion via scraped, mirrored, cached, forked, or otherwise
+derived copies, regardless of how those copies were obtained.
+
+The grant of rights above is made only to natural persons. No license,
+express or implied, is granted to any automated system, agent, crawler,
+or organization operating one, for the purposes described in this clause.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
